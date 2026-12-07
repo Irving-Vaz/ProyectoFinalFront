@@ -1,0 +1,220 @@
+.pagina-libros {
+    min-height: 100vh;
+    background-color: #111;
+    color: white;
+    padding: 30px 15px;
+}
+
+.barra-libros {
+    background-color: #1c1c1c;
+    border: 1px solid #ff7b00;
+    border-radius: 12px;
+    padding: 18px 24px;
+    box-shadow: 0 0 25px rgba(255, 123, 0, 0.12);
+    margin-bottom: 24px;
+}
+
+.titulo-libros {
+    color: #ff7b00;
+    font-weight: bold;
+    margin: 0;
+}
+
+.subtitulo-libros {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.subtitulo-libros strong {
+    color: #fff;
+}
+
+.tarjeta-libros {
+    background-color: #1c1c1c;
+    border: 1px solid #ff7b00;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 123, 0, 0.12);
+    overflow: hidden;
+}
+
+.encabezado-tarjeta-libros {
+    background-color: #161616;
+    border-bottom: 1px solid #ff7b00;
+    padding: 16px 20px;
+}
+
+.encabezado-tarjeta-libros h5 {
+    color: #ff7b00;
+    font-weight: bold;
+    margin: 0;
+}
+
+.cuerpo-tarjeta-libros {
+    padding: 22px 20px;
+}
+
+.tarjeta-libros label {
+    display: block;
+    color: #eee;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.campo-libros {
+    background-color: #292929;
+    border: 1px solid #444;
+    color: white;
+    padding: 11px;
+}
+
+.campo-libros::placeholder {
+    color: #888;
+}
+
+.campo-libros:focus {
+    background-color: #292929;
+    color: white;
+    border-color: #ff7b00;
+    box-shadow: 0 0 0 0.2rem rgba(255, 123, 0, 0.2);
+}
+
+.mensaje-error-libros {
+    display: block;
+    color: #ff5555;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.btn-naranja-libros {
+    width: 100%;
+    padding: 11px 16px;
+    background-color: #ff7b00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-naranja-libros:hover {
+    background-color: #e06d00;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.btn-secundario-libros {
+    padding: 9px 16px;
+    background-color: transparent;
+    color: #eee;
+    border: 1px solid #555;
+    border-radius: 6px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.btn-secundario-libros:hover {
+    border-color: #ff7b00;
+    color: #ff7b00;
+}
+
+.btn-salir-libros {
+    padding: 9px 16px;
+    background-color: #c9302c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.btn-salir-libros:hover {
+    background-color: #a92420;
+    color: white;
+}
+
+.badge-registros {
+    background-color: #ff7b00;
+    color: white;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.tabla-libros {
+    width: 100%;
+    margin-bottom: 0;
+    color: #eee;
+    border-collapse: collapse;
+    --bs-table-bg: transparent;
+    --bs-table-color: #eee;
+    --bs-table-striped-bg: #232323;
+    --bs-table-striped-color: #eee;
+    --bs-table-hover-bg: rgba(255, 123, 0, 0.1);
+    --bs-table-hover-color: #fff;
+    --bs-table-border-color: #333;
+}
+
+.tabla-libros thead th {
+    background-color: #292929;
+    color: #ff7b00;
+    border-bottom: 2px solid #ff7b00;
+    padding: 12px 14px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tabla-libros tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #333;
+    vertical-align: middle;
+}
+
+.estado-tabla-vacia {
+    text-align: center;
+    color: #aaa;
+    margin: 30px 0;
+}
+
+.btn-accion-editar {
+    background-color: #ff7b00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.btn-accion-editar:hover {
+    background-color: #e06d00;
+    color: white;
+}
+
+.btn-accion-eliminar {
+    background-color: #c9302c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.btn-accion-eliminar:hover {
+    background-color: #a92420;
+    color: white;
+}
+
+.texto-inferior-libros {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 22px;
+    margin-bottom: 0;
+}

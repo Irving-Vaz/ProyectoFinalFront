@@ -1,0 +1,113 @@
+/* Fondo general */
+.pagina-formulario {
+    min-height: 100vh;
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: white;
+}
+
+/* Tarjeta del formulario */
+.tarjeta-formulario {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    background-color: #1c1c1c;
+    border: 1px solid #ff7b00;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 123, 0, 0.12);
+}
+
+/* Encabezado */
+.encabezado-formulario {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.encabezado-formulario h2 {
+    color: #ff7b00;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.encabezado-formulario p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.icono-registro {
+    font-size: 35px;
+    color: #ff7b00;
+}
+
+/* Etiquetas */
+.tarjeta-formulario label {
+    display: block;
+    color: #eee;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Campos */
+.campo-naranja {
+    background-color: #292929;
+    border: 1px solid #444;
+    color: white;
+    padding: 11px;
+}
+
+.campo-naranja::placeholder {
+    color: #888;
+}
+
+.campo-naranja:focus {
+    background-color: #292929;
+    color: white;
+    border-color: #ff7b00;
+    box-shadow: 0 0 0 0.2rem rgba(255, 123, 0, 0.2);
+}
+
+/* Color del calendario */
+.campo-naranja::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* Mensajes de error */
+.mensaje-error {
+    display: block;
+    color: #ff5555;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* Botón */
+.btn-enviar {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #ff7b00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #e06d00;
+    transform: translateY(-2px);
+}
+
+/* Pie */
+.texto-inferior {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 22px;
+    margin-bottom: 0;
+}
