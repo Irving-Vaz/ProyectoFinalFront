@@ -1,4 +1,4 @@
-import {BrowserRouter, Routes, Route} from 'react-router-dom';
+import {HashRouter,BrowserRouter, Routes, Route} from 'react-router-dom';
 import Home from './pages/Home';
 import Login from './pages/Login';
 import Registro from './pages/Registro';
@@ -12,6 +12,7 @@ import Libros from './pages/Libros';
 
 const App = () => {
   return (
+    <HashRouter>
     <BrowserRouter>
       <Routes>
         <Route path='/' element={<Home/>} />
@@ -23,6 +24,7 @@ const App = () => {
         <Route path='/personaje/:id' element={<Personaje/>} />
        </Routes>
     </BrowserRouter>
+    </HashRouter>
   )
 }
 
